@@ -5,9 +5,6 @@
     <meta name="viewport" content="width=device-width, initial- scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Simple Laravel 11 CRUD Application Tutorial</title>
-    index.blade.php is the Laravel CRUD application main landing page which will list all
-    products from database table along with pagination.
-    Copy and paste the below code in the file resources/views/products/index.blade.php
 
     <link rel="stylesheet"
           href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap. min.css">

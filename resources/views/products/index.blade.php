@@ -1,5 +1,6 @@
 @extends('layouts.app')
 @section('content')
+
 <div class="row justify-content-center mt-3">
     <div class="col-md-12">
         @session('success')
@@ -50,9 +51,6 @@
                                             onclick="return confirm('Do you want to delete this product?');">
                                             <i class="bi bi-trash"></i> Delete
                                         </button>
-
-                                        create.blade.php is a file to add new product blade view file, just copy and paste the
-                                        below code in the file resources/views/products/create.blade.php
                                     </form>
                                 </td>
                             </tr>
